@@ -12,7 +12,7 @@ A student project built with React and React Router. It uses TheMealDB for recip
 - Shopping cart
 - Perfect-meal matching by servings, time and budget
 - Spin-the-Plate random recipe picker
-- A nutrition diary with Edamam estimates and manual logging
+- A daily calorie counter with manual meal logging
 
 ## Run locally
 
@@ -32,20 +32,11 @@ npm run build
 npm run preview
 ```
 
-The app uses TheMealDB for recipe search, categories, ingredients and instructions. The nutrition diary can use Edamam to estimate calories and macros from a recipe title, serving count and ingredient list. Spoonacular is not currently used. If TheMealDB is unavailable, the recipe page shows an error and saved planner data remains available.
-
-To enable Edamam, copy `.env.example` to `.env.local`, add your Edamam App ID and App Key, and restart Vite:
-
-```bash
-cp .env.example .env.local
-npm run dev
-```
-
-The nutrition form estimates a recipe, shows per-serving calories, protein, carbohydrates, fat, and available diet/health labels, then lets the user add one serving to their diary. Manual calorie logging remains available. Edamam credentials in a Vite frontend are visible in the browser, so use this setup for a classroom demo only; a deployed product should call Edamam through a server.
+The app uses TheMealDB for recipe search, categories, ingredients and instructions. Spoonacular is not currently used. If TheMealDB is unavailable, the recipe page shows an error and saved planner data remains available.
 
 The login is a classroom demonstration only: account credentials are stored in the browser's localStorage. Real account security requires a server and must not use this method for real users.
 
-The calorie tracker records values entered by the user because TheMealDB does not provide nutrition data for these recipes.
+The calorie tracker records calorie values entered by the user because TheMealDB does not provide nutrition data for these recipes.
 
 
 ## Where the code lives
